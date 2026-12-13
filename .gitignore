@@ -1,0 +1,30 @@
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+.aws/
+.kube/
+kubeconfig
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+dist/
+build/
